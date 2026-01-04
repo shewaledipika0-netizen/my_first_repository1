@@ -1,0 +1,484 @@
+Jan-04 05:07:41.014 [main] DEBUG nextflow.cli.Launcher - $> nextflow run main.nf
+Jan-04 05:07:41.152 [main] DEBUG nextflow.cli.CmdRun - N E X T F L O W  ~  version 24.10.6
+Jan-04 05:07:41.234 [main] DEBUG nextflow.plugin.PluginsFacade - Setting up plugin manager > mode=prod; embedded=false; plugins-dir=/home/payal/.nextflow/plugins; core-plugins: nf-amazon@2.9.3,nf-azure@1.10.2,nf-cloudcache@0.4.2,nf-codecommit@0.2.2,nf-console@1.1.4,nf-google@1.15.4,nf-tower@1.9.3,nf-wave@1.7.5
+Jan-04 05:07:41.282 [main] INFO  o.pf4j.DefaultPluginStatusProvider - Enabled plugins: []
+Jan-04 05:07:41.284 [main] INFO  o.pf4j.DefaultPluginStatusProvider - Disabled plugins: []
+Jan-04 05:07:41.291 [main] INFO  org.pf4j.DefaultPluginManager - PF4J version 3.12.0 in 'deployment' mode
+Jan-04 05:07:41.319 [main] INFO  org.pf4j.AbstractPluginManager - No plugins
+Jan-04 05:07:41.460 [main] DEBUG nextflow.cli.CmdRun - Applied DSL=2 by global default
+Jan-04 05:07:41.506 [main] DEBUG nextflow.cli.CmdRun - Launching `main.nf` [magical_turing] DSL2 - revision: 2cedf11545
+Jan-04 05:07:41.509 [main] DEBUG nextflow.plugin.PluginsFacade - Plugins default=[]
+Jan-04 05:07:41.510 [main] DEBUG nextflow.plugin.PluginsFacade - Plugins resolved requirement=[]
+Jan-04 05:07:41.656 [main] DEBUG nextflow.Session - Session UUID: f66cdd62-8663-4605-8532-5be212cc06fb
+Jan-04 05:07:41.657 [main] DEBUG nextflow.Session - Run name: magical_turing
+Jan-04 05:07:41.658 [main] DEBUG nextflow.Session - Executor pool size: 8
+Jan-04 05:07:41.687 [main] DEBUG nextflow.file.FilePorter - File porter settings maxRetries=3; maxTransfers=50; pollTimeout=null
+Jan-04 05:07:41.701 [main] DEBUG nextflow.util.ThreadPoolBuilder - Creating thread pool 'FileTransfer' minSize=10; maxSize=24; workQueue=LinkedBlockingQueue[-1]; allowCoreThreadTimeout=false
+Jan-04 05:07:41.799 [main] DEBUG nextflow.cli.CmdRun - 
+  Version: 24.10.6 build 5937
+  Created: 23-04-2025 16:53 UTC 
+  System: Linux 4.4.0-19041-Microsoft
+  Runtime: Groovy 4.0.23 on OpenJDK 64-Bit Server VM 11.0.26-internal+0-adhoc..src
+  Encoding: UTF-8 (UTF-8)
+  Process: 1748@DESKTOP-BLOSRU8 [127.0.1.1]
+  CPUs: 8 - Mem: 7.9 GB (1.9 GB) - Swap: 24 GB (23.5 GB)
+Jan-04 05:07:41.865 [main] DEBUG nextflow.Session - Work-dir: /home/payal/my_first_repository1/nf_pipeline/work [UNKNOWN (0x53464846)]
+Jan-04 05:07:41.866 [main] DEBUG nextflow.Session - Script base path does not exist or is not a directory: /home/payal/my_first_repository1/nf_pipeline/bin
+Jan-04 05:07:41.911 [main] DEBUG nextflow.executor.ExecutorFactory - Extension executors providers=[]
+Jan-04 05:07:41.966 [main] DEBUG nextflow.Session - Observer factory: DefaultObserverFactory
+Jan-04 05:07:42.036 [main] DEBUG nextflow.cache.CacheFactory - Using Nextflow cache factory: nextflow.cache.DefaultCacheFactory
+Jan-04 05:07:42.067 [main] DEBUG nextflow.util.CustomThreadPool - Creating default thread pool > poolSize: 9; maxThreads: 1000
+Jan-04 05:07:42.255 [main] DEBUG nextflow.Session - Session start
+Jan-04 05:07:43.272 [main] DEBUG nextflow.script.ScriptRunner - > Launching execution
+Jan-04 05:07:43.308 [main] DEBUG n.secret.LocalSecretsProvider - Secrets store: /home/payal/.nextflow/secrets/store.json
+Jan-04 05:07:43.326 [main] DEBUG nextflow.secret.SecretsLoader - Discovered secrets providers: [nextflow.secret.LocalSecretsProvider@46fb0c33] - activable => nextflow.secret.LocalSecretsProvider@46fb0c33
+Jan-04 05:07:43.531 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Jan-04 05:07:43.532 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Jan-04 05:07:43.545 [main] DEBUG nextflow.executor.Executor - [warm up] executor > local
+Jan-04 05:07:43.564 [main] DEBUG n.processor.LocalPollingMonitor - Creating local task monitor for executor 'local' > cpus=8; memory=7.9 GB; capacity=8; pollInterval=100ms; dumpInterval=5m
+Jan-04 05:07:43.570 [main] DEBUG n.processor.TaskPollingMonitor - >>> barrier register (monitor: local)
+Jan-04 05:07:43.764 [main] DEBUG nextflow.Session - Workflow process names [dsl2]: FASTQC
+Jan-04 05:07:43.765 [main] DEBUG nextflow.Session - Igniting dataflow network (2)
+Jan-04 05:07:43.778 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > FASTQC
+Jan-04 05:07:43.782 [main] DEBUG nextflow.script.ScriptRunner - Parsed script files:
+  Script_a65bfffb011f35cc: /home/payal/my_first_repository1/nf_pipeline/main.nf
+Jan-04 05:07:43.782 [main] DEBUG nextflow.script.ScriptRunner - > Awaiting termination 
+Jan-04 05:07:43.783 [main] DEBUG nextflow.Session - Session await
+Jan-04 05:07:44.190 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Jan-04 05:07:44.203 [Task submitter] INFO  nextflow.Session - [1e/7c65e5] Submitted process > FASTQC (1)
+Jan-04 05:07:58.734 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 1; name: FASTQC (1); status: COMPLETED; exit: 0; error: -; workDir: /home/payal/my_first_repository1/nf_pipeline/work/1e/7c65e56c0df04ce3c4824f539586d4]
+Jan-04 05:07:58.738 [Task monitor] DEBUG nextflow.util.ThreadPoolBuilder - Creating thread pool 'TaskFinalizer' minSize=10; maxSize=24; workQueue=LinkedBlockingQueue[-1]; allowCoreThreadTimeout=false
+Jan-04 05:07:58.796 [TaskFinalizer-1] DEBUG nextflow.processor.TaskProcessor - Handling unexpected condition for
+  task: name=FASTQC (1); work-dir=/home/payal/my_first_repository1/nf_pipeline/work/1e/7c65e56c0df04ce3c4824f539586d4
+  error [nextflow.exception.MissingFileException]: Missing output file(s) `qc_*` expected by process `FASTQC (1)`
+Jan-04 05:07:58.913 [TaskFinalizer-1] ERROR nextflow.processor.TaskProcessor - Error executing process > 'FASTQC (1)'
+
+Caused by:
+  Missing output file(s) `qc_*` expected by process `FASTQC (1)`
+
+
+Command executed:
+
+  fastqc sample.fastq.gz -o .
+
+Command exit status:
+  0
+
+Command output:
+  application/gzip
+  Analysis complete for sample.fastq.gz
+
+Command error:
+  Started analysis of sample.fastq.gz
+  Approx 5% complete for sample.fastq.gz
+  Approx 10% complete for sample.fastq.gz
+  Approx 15% complete for sample.fastq.gz
+  Approx 20% complete for sample.fastq.gz
+  Approx 25% complete for sample.fastq.gz
+  Approx 30% complete for sample.fastq.gz
+  Approx 35% complete for sample.fastq.gz
+  Approx 40% complete for sample.fastq.gz
+  Approx 45% complete for sample.fastq.gz
+  Approx 50% complete for sample.fastq.gz
+  Approx 55% complete for sample.fastq.gz
+  Approx 60% complete for sample.fastq.gz
+  Approx 65% complete for sample.fastq.gz
+  Approx 70% complete for sample.fastq.gz
+  Approx 75% complete for sample.fastq.gz
+  Approx 80% complete for sample.fastq.gz
+  Approx 85% complete for sample.fastq.gz
+  Approx 90% complete for sample.fastq.gz
+  Approx 95% complete for sample.fastq.gz
+
+Work dir:
+  /home/payal/my_first_repository1/nf_pipeline/work/1e/7c65e56c0df04ce3c4824f539586d4
+
+Tip: when you have fixed the problem you can continue the execution adding the option `-resume` to the run command line
+Jan-04 05:07:58.927 [main] DEBUG nextflow.Session - Session await > all processes finished
+Jan-04 05:07:58.928 [TaskFinalizer-1] DEBUG nextflow.Session - Session aborted -- Cause: Missing output file(s) `qc_*` expected by process `FASTQC (1)`
+Jan-04 05:07:58.933 [Task monitor] DEBUG n.processor.TaskPollingMonitor - <<< barrier arrives (monitor: local) - terminating tasks monitor poll loop
+Jan-04 05:07:58.934 [main] DEBUG nextflow.Session - Session await > all barriers passed
+Jan-04 05:07:58.973 [main] DEBUG n.trace.WorkflowStatsObserver - Workflow completed > WorkflowStats[succeededCount=0; failedCount=1; ignoredCount=0; cachedCount=0; pendingCount=0; submittedCount=0; runningCount=0; retriesCount=0; abortedCount=0; succeedDuration=0ms; failedDuration=14.5s; cachedDuration=0ms;loadCpus=0; loadMemory=0; peakRunning=1; peakCpus=1; peakMemory=0; ]
+Jan-04 05:07:59.000 [TaskFinalizer-1] DEBUG nextflow.Session - 
+Thread[Signal Dispatcher,9,system]
+
+Thread[Thread-1,5,main]
+  java.base@11.0.26-internal/jdk.internal.misc.Unsafe.park(Native Method)
+  java.base@11.0.26-internal/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:234)
+  java.base@11.0.26-internal/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.awaitNanos(AbstractQueuedSynchronizer.java:2123)
+  java.base@11.0.26-internal/java.util.concurrent.LinkedBlockingDeque.pollFirst(LinkedBlockingDeque.java:513)
+  java.base@11.0.26-internal/java.util.concurrent.LinkedBlockingDeque.poll(LinkedBlockingDeque.java:675)
+  app//nextflow.util.SimpleAgent.run(SimpleAgent.groovy:89)
+  java.base@11.0.26-internal/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+  java.base@11.0.26-internal/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+  java.base@11.0.26-internal/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+  java.base@11.0.26-internal/java.lang.reflect.Method.invoke(Method.java:566)
+  app//org.codehaus.groovy.reflection.CachedMethod.invoke(CachedMethod.java:343)
+  app//groovy.lang.MetaMethod.doMethodInvoke(MetaMethod.java:328)
+  app//groovy.lang.MetaClassImpl.doInvokeMethod(MetaClassImpl.java:1333)
+  app//groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1088)
+  app//groovy.lang.MetaClassImpl.invokeMethodClosure(MetaClassImpl.java:1017)
+  app//groovy.lang.MetaClassImpl.doInvokeMethod(MetaClassImpl.java:1207)
+  app//groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1088)
+  app//groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1007)
+  app//groovy.lang.Closure.call(Closure.java:433)
+  app//groovy.lang.Closure.call(Closure.java:412)
+  app//groovy.lang.Closure.run(Closure.java:505)
+  java.base@11.0.26-internal/java.lang.Thread.run(Thread.java:829)
+
+Thread[Common-Cleaner,8,InnocuousThreadGroup]
+  java.base@11.0.26-internal/java.lang.Object.wait(Native Method)
+  java.base@11.0.26-internal/java.lang.ref.ReferenceQueue.remove(ReferenceQueue.java:155)
+  java.base@11.0.26-internal/jdk.internal.ref.CleanerImpl.run(CleanerImpl.java:148)
+  java.base@11.0.26-internal/java.lang.Thread.run(Thread.java:829)
+  java.base@11.0.26-internal/jdk.internal.misc.InnocuousThread.run(InnocuousThread.java:161)
+
+Thread[PathVisitor-1,5,main]
+  java.base@11.0.26-internal/jdk.internal.misc.Unsafe.park(Native Method)
+  java.base@11.0.26-internal/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:234)
+  java.base@11.0.26-internal/java.util.concurrent.SynchronousQueue$TransferStack.awaitFulfill(SynchronousQueue.java:462)
+  java.base@11.0.26-internal/java.util.concurrent.SynchronousQueue$TransferStack.transfer(SynchronousQueue.java:361)
+  java.base@11.0.26-internal/java.util.concurrent.SynchronousQueue.poll(SynchronousQueue.java:937)
+  java.base@11.0.26-internal/java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1053)
+  java.base@11.0.26-internal/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1114)
+  java.base@11.0.26-internal/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:628)
+  java.base@11.0.26-internal/java.lang.Thread.run(Thread.java:829)
+
+Thread[Actor Thread 4,5,main]
+  java.base@11.0.26-internal/jdk.internal.misc.Unsafe.park(Native Method)
+  java.base@11.0.26-internal/java.util.concurrent.locks.LockSupport.park(LockSupport.java:194)
+  java.base@11.0.26-internal/java.util.concurrent.SynchronousQueue$TransferStack.awaitFulfill(SynchronousQueue.java:460)
+  java.base@11.0.26-internal/java.util.concurrent.SynchronousQueue$TransferStack.transfer(SynchronousQueue.java:361)
+  java.base@11.0.26-internal/java.util.concurrent.SynchronousQueue.take(SynchronousQueue.java:920)
+  java.base@11.0.26-internal/java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1054)
+  java.base@11.0.26-internal/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1114)
+  java.base@11.0.26-internal/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:628)
+  java.base@11.0.26-internal/java.lang.Thread.run(Thread.java:829)
+
+Thread[Task submitter,5,main]
+  java.base@11.0.26-internal/jdk.internal.misc.Unsafe.park(Native Method)
+  java.base@11.0.26-internal/java.util.concurrent.locks.LockSupport.park(LockSupport.java:194)
+  java.base@11.0.26-internal/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.await(AbstractQueuedSynchronizer.java:2081)
+  app//nextflow.processor.TaskPollingMonitor.awaitTasks(TaskPollingMonitor.groovy:388)
+  app//nextflow.processor.TaskPollingMonitor.submitLoop(TaskPollingMonitor.groovy:412)
+  java.base@11.0.26-internal/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+  java.base@11.0.26-internal/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+  java.base@11.0.26-internal/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+  java.base@11.0.26-internal/java.lang.reflect.Method.invoke(Method.java:566)
+  app//org.codehaus.groovy.reflection.CachedMethod.invoke(CachedMethod.java:343)
+  app//groovy.lang.MetaMethod.doMethodInvoke(MetaMethod.java:328)
+  app//groovy.lang.MetaClassImpl.doInvokeMethod(MetaClassImpl.java:1333)
+  app//groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1088)
+  app//groovy.lang.MetaClassImpl.invokeMethodClosure(MetaClassImpl.java:1017)
+  app//groovy.lang.MetaClassImpl.doInvokeMethod(MetaClassImpl.java:1207)
+  app//groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1088)
+  app//groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1007)
+  app//groovy.lang.Closure.call(Closure.java:433)
+  app//groovy.lang.Closure.call(Closure.java:412)
+  app//groovy.lang.Closure.run(Closure.java:505)
+  java.base@11.0.26-internal/java.lang.Thread.run(Thread.java:829)
+
+Thread[main,5,main]
+  java.base@11.0.26-internal/java.lang.Object.wait(Native Method)
+  java.base@11.0.26-internal/java.lang.Thread.join(Thread.java:1300)
+  java.base@11.0.26-internal/java.lang.Thread.join(Thread.java:1375)
+  app//nextflow.trace.AnsiLogObserver.onFlowComplete(AnsiLogObserver.groovy:506)
+  app//nextflow.Session.notifyFlowComplete(Session.groovy:1155)
+  app//nextflow.Session.shutdown0(Session.groovy:749)
+  app//nextflow.Session.destroy(Session.groovy:694)
+  app//nextflow.script.ScriptRunner.shutdown(ScriptRunner.groovy:260)
+  app//nextflow.script.ScriptRunner.execute(ScriptRunner.groovy:146)
+  app//nextflow.cli.CmdRun.run(CmdRun.groovy:376)
+  app//nextflow.cli.Launcher.run(Launcher.groovy:503)
+  app//nextflow.cli.Launcher.main(Launcher.groovy:658)
+
+Thread[Actor Thread 2,5,main]
+  java.base@11.0.26-internal/jdk.internal.misc.Unsafe.park(Native Method)
+  java.base@11.0.26-internal/java.util.concurrent.locks.LockSupport.park(LockSupport.java:194)
+  java.base@11.0.26-internal/java.util.concurrent.SynchronousQueue$TransferStack.awaitFulfill(SynchronousQueue.java:460)
+  java.base@11.0.26-internal/java.util.concurrent.SynchronousQueue$TransferStack.transfer(SynchronousQueue.java:361)
+  java.base@11.0.26-internal/java.util.concurrent.SynchronousQueue.take(SynchronousQueue.java:920)
+  java.base@11.0.26-internal/java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1054)
+  java.base@11.0.26-internal/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1114)
+  java.base@11.0.26-internal/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:628)
+  java.base@11.0.26-internal/java.lang.Thread.run(Thread.java:829)
+
+Thread[Reference Handler,10,system]
+  java.base@11.0.26-internal/java.lang.ref.Reference.waitForReferencePendingList(Native Method)
+  java.base@11.0.26-internal/java.lang.ref.Reference.processPendingReferences(Reference.java:241)
+  java.base@11.0.26-internal/java.lang.ref.Reference$ReferenceHandler.run(Reference.java:213)
+
+Thread[Actor Thread 6,5,main]
+  java.base@11.0.26-internal/jdk.internal.misc.Unsafe.park(Native Method)
+  java.base@11.0.26-internal/java.util.concurrent.locks.LockSupport.park(LockSupport.java:194)
+  java.base@11.0.26-internal/java.util.concurrent.SynchronousQueue$TransferStack.awaitFulfill(SynchronousQueue.java:460)
+  java.base@11.0.26-internal/java.util.concurrent.SynchronousQueue$TransferStack.transfer(SynchronousQueue.java:361)
+  java.base@11.0.26-internal/java.util.concurrent.SynchronousQueue.take(SynchronousQueue.java:920)
+  java.base@11.0.26-internal/java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1054)
+  java.base@11.0.26-internal/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1114)
+  java.base@11.0.26-internal/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:628)
+  java.base@11.0.26-internal/java.lang.Thread.run(Thread.java:829)
+
+Thread[Actor Thread 3,5,main]
+  java.base@11.0.26-internal/jdk.internal.misc.Unsafe.park(Native Method)
+  java.base@11.0.26-internal/java.util.concurrent.locks.LockSupport.park(LockSupport.java:194)
+  java.base@11.0.26-internal/java.util.concurrent.SynchronousQueue$TransferStack.awaitFulfill(SynchronousQueue.java:460)
+  java.base@11.0.26-internal/java.util.concurrent.SynchronousQueue$TransferStack.transfer(SynchronousQueue.java:361)
+  java.base@11.0.26-internal/java.util.concurrent.SynchronousQueue.take(SynchronousQueue.java:920)
+  java.base@11.0.26-internal/java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1054)
+  java.base@11.0.26-internal/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1114)
+  java.base@11.0.26-internal/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:628)
+  java.base@11.0.26-internal/java.lang.Thread.run(Thread.java:829)
+
+Thread[pool-2-thread-1,5,main]
+  java.base@11.0.26-internal/jdk.internal.misc.Unsafe.park(Native Method)
+  java.base@11.0.26-internal/java.util.concurrent.locks.LockSupport.park(LockSupport.java:194)
+  java.base@11.0.26-internal/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.await(AbstractQueuedSynchronizer.java:2081)
+  java.base@11.0.26-internal/java.util.concurrent.LinkedBlockingQueue.take(LinkedBlockingQueue.java:433)
+  java.base@11.0.26-internal/java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1054)
+  java.base@11.0.26-internal/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1114)
+  java.base@11.0.26-internal/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:628)
+  java.base@11.0.26-internal/java.lang.Thread.run(Thread.java:829)
+
+Thread[Actor Thread 1,5,main]
+  java.base@11.0.26-internal/jdk.internal.misc.Unsafe.park(Native Method)
+  java.base@11.0.26-internal/java.util.concurrent.locks.LockSupport.park(LockSupport.java:194)
+  java.base@11.0.26-internal/java.util.concurrent.SynchronousQueue$TransferStack.awaitFulfill(SynchronousQueue.java:460)
+  java.base@11.0.26-internal/java.util.concurrent.SynchronousQueue$TransferStack.transfer(SynchronousQueue.java:361)
+  java.base@11.0.26-internal/java.util.concurrent.SynchronousQueue.take(SynchronousQueue.java:920)
+  java.base@11.0.26-internal/java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1054)
+  java.base@11.0.26-internal/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1114)
+  java.base@11.0.26-internal/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:628)
+  java.base@11.0.26-internal/java.lang.Thread.run(Thread.java:829)
+
+Thread[Finalizer,8,system]
+  java.base@11.0.26-internal/java.lang.Object.wait(Native Method)
+  java.base@11.0.26-internal/java.lang.ref.ReferenceQueue.remove(ReferenceQueue.java:155)
+  java.base@11.0.26-internal/java.lang.ref.ReferenceQueue.remove(ReferenceQueue.java:176)
+  java.base@11.0.26-internal/java.lang.ref.Finalizer$FinalizerThread.run(Finalizer.java:170)
+
+Thread[AnsiLogObserver,5,main]
+  java.base@11.0.26-internal/java.io.FileOutputStream.writeBytes(Native Method)
+  java.base@11.0.26-internal/java.io.FileOutputStream.write(FileOutputStream.java:354)
+  java.base@11.0.26-internal/java.io.BufferedOutputStream.flushBuffer(BufferedOutputStream.java:81)
+  java.base@11.0.26-internal/java.io.BufferedOutputStream.flush(BufferedOutputStream.java:142)
+  java.base@11.0.26-internal/java.io.PrintStream.write(PrintStream.java:530)
+  java.base@11.0.26-internal/java.io.FilterOutputStream.write(FilterOutputStream.java:87)
+  java.base@11.0.26-internal/java.io.FilterOutputStream.write(FilterOutputStream.java:137)
+  java.base@11.0.26-internal/java.io.PrintStream.write(PrintStream.java:559)
+  java.base@11.0.26-internal/sun.nio.cs.StreamEncoder.writeBytes(StreamEncoder.java:233)
+  java.base@11.0.26-internal/sun.nio.cs.StreamEncoder.implFlushBuffer(StreamEncoder.java:312)
+  java.base@11.0.26-internal/sun.nio.cs.StreamEncoder.flushBuffer(StreamEncoder.java:104)
+  java.base@11.0.26-internal/java.io.OutputStreamWriter.flushBuffer(OutputStreamWriter.java:181)
+  java.base@11.0.26-internal/java.io.PrintStream.write(PrintStream.java:606)
+  java.base@11.0.26-internal/java.io.PrintStream.print(PrintStream.java:745)
+  app//nextflow.trace.AnsiLogObserver.printAnsiLines(AnsiLogObserver.groovy:379)
+  app//nextflow.trace.AnsiLogObserver.printAndCountLines(AnsiLogObserver.groovy:333)
+  app//nextflow.trace.AnsiLogObserver.renderProgress(AnsiLogObserver.groovy:318)
+  app//nextflow.trace.AnsiLogObserver.render0(AnsiLogObserver.groovy:183)
+  java.base@11.0.26-internal/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+  java.base@11.0.26-internal/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+  java.base@11.0.26-internal/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+  java.base@11.0.26-internal/java.lang.reflect.Method.invoke(Method.java:566)
+  app//org.codehaus.groovy.reflection.CachedMethod.invoke(CachedMethod.java:343)
+  app//groovy.lang.MetaMethod.doMethodInvoke(MetaMethod.java:328)
+  app//groovy.lang.MetaClassImpl.doInvokeMethod(MetaClassImpl.java:1333)
+  app//groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1088)
+  app//groovy.lang.MetaClassImpl.invokeMethodClosure(MetaClassImpl.java:1017)
+  app//groovy.lang.MetaClassImpl.doInvokeMethod(MetaClassImpl.java:1207)
+  app//groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1088)
+  app//groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1007)
+  app//groovy.lang.Closure.call(Closure.java:433)
+  app//groovy.lang.Closure.call(Closure.java:412)
+  app//groovy.lang.Closure.run(Closure.java:505)
+  java.base@11.0.26-internal/java.lang.Thread.run(Thread.java:829)
+
+Thread[TaskFinalizer-1,5,main]
+  java.base@11.0.26-internal/java.lang.Thread.dumpThreads(Native Method)
+  java.base@11.0.26-internal/java.lang.Thread.getAllStackTraces(Thread.java:1653)
+  app//nextflow.util.SysHelper.dumpThreads(SysHelper.groovy:188)
+  app//nextflow.Session.abort(Session.groovy:800)
+  app//nextflow.Session.fault(Session.groovy:766)
+  app//nextflow.processor.TaskPollingMonitor.finalizeTask(TaskPollingMonitor.groovy:695)
+  app//nextflow.processor.TaskPollingMonitor.safeFinalizeTask(TaskPollingMonitor.groovy:678)
+  java.base@11.0.26-internal/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+  java.base@11.0.26-internal/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+  java.base@11.0.26-internal/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+  java.base@11.0.26-internal/java.lang.reflect.Method.invoke(Method.java:566)
+  app//org.codehaus.groovy.reflection.CachedMethod.invoke(CachedMethod.java:343)
+  app//groovy.lang.MetaMethod.doMethodInvoke(MetaMethod.java:328)
+  app//groovy.lang.MetaClassImpl.doInvokeMethod(MetaClassImpl.java:1333)
+  app//groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1088)
+  app//groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1007)
+  app//org.codehaus.groovy.runtime.InvokerHelper.invokePogoMethod(InvokerHelper.java:645)
+  app//org.codehaus.groovy.runtime.InvokerHelper.invokeMethod(InvokerHelper.java:628)
+  app//org.codehaus.groovy.runtime.InvokerHelper.invokeMethodSafe(InvokerHelper.java:82)
+  app//nextflow.processor.TaskPollingMonitor$_checkTaskStatus_lambda8.doCall(TaskPollingMonitor.groovy:668)
+  app//nextflow.processor.TaskPollingMonitor$$Lambda$389/0x00000001004db440.run(Unknown Source)
+  java.base@11.0.26-internal/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:515)
+  java.base@11.0.26-internal/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+  java.base@11.0.26-internal/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1128)
+  java.base@11.0.26-internal/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:628)
+  java.base@11.0.26-internal/java.lang.Thread.run(Thread.java:829)
+
+Thread[process reaper,10,system]
+  java.base@11.0.26-internal/jdk.internal.misc.Unsafe.park(Native Method)
+  java.base@11.0.26-internal/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:234)
+  java.base@11.0.26-internal/java.util.concurrent.SynchronousQueue$TransferStack.awaitFulfill(SynchronousQueue.java:462)
+  java.base@11.0.26-internal/java.util.concurrent.SynchronousQueue$TransferStack.transfer(SynchronousQueue.java:361)
+  java.base@11.0.26-internal/java.util.concurrent.SynchronousQueue.poll(SynchronousQueue.java:937)
+  java.base@11.0.26-internal/java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1053)
+  java.base@11.0.26-internal/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1114)
+  java.base@11.0.26-internal/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:628)
+  java.base@11.0.26-internal/java.lang.Thread.run(Thread.java:829)
+
+Thread[Actor Thread 5,5,main]
+  java.base@11.0.26-internal/jdk.internal.misc.Unsafe.park(Native Method)
+  java.base@11.0.26-internal/java.util.concurrent.locks.LockSupport.park(LockSupport.java:194)
+  java.base@11.0.26-internal/java.util.concurrent.SynchronousQueue$TransferStack.awaitFulfill(SynchronousQueue.java:460)
+  java.base@11.0.26-internal/java.util.concurrent.SynchronousQueue$TransferStack.transfer(SynchronousQueue.java:361)
+  java.base@11.0.26-internal/java.util.concurrent.SynchronousQueue.take(SynchronousQueue.java:920)
+  java.base@11.0.26-internal/java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1054)
+  java.base@11.0.26-internal/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1114)
+  java.base@11.0.26-internal/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:628)
+  java.base@11.0.26-internal/java.lang.Thread.run(Thread.java:829)
+
+Thread[Actor Thread 7,5,main]
+  java.base@11.0.26-internal/java.lang.Class.privateGetPublicMethods(Class.java:3182)
+  java.base@11.0.26-internal/java.lang.Class.getMethods(Class.java:1904)
+  app//org.codehaus.groovy.reflection.stdclasses.CachedSAMClass.getSAMMethod(CachedSAMClass.java:172)
+  app//org.codehaus.groovy.reflection.ClassInfo.isSAM(ClassInfo.java:388)
+  app//org.codehaus.groovy.reflection.ClassInfo.createCachedClass(ClassInfo.java:378)
+  app//org.codehaus.groovy.reflection.ClassInfo.access$300(ClassInfo.java:72)
+  app//org.codehaus.groovy.reflection.ClassInfo$LazyCachedClassRef.initValue(ClassInfo.java:437)
+  app//org.codehaus.groovy.reflection.ClassInfo$LazyCachedClassRef.initValue(ClassInfo.java:426)
+  app//org.codehaus.groovy.util.LazyReference.getLocked(LazyReference.java:50)
+  app//org.codehaus.groovy.util.LazyReference.get(LazyReference.java:37)
+  app//org.codehaus.groovy.reflection.ClassInfo.getCachedClass(ClassInfo.java:147)
+  app//org.codehaus.groovy.reflection.ReflectionCache.getCachedClass(ReflectionCache.java:103)
+  app//org.codehaus.groovy.reflection.ParameterTypes.getParametersTypes0(ParameterTypes.java:80)
+  app//org.codehaus.groovy.reflection.ParameterTypes.getParameterTypes(ParameterTypes.java:66)
+  app//org.codehaus.groovy.reflection.CachedMethod.compareToMethod(CachedMethod.java:125)
+  app//org.codehaus.groovy.reflection.CachedMethod.compareTo(CachedMethod.java:84)
+  app//org.codehaus.groovy.reflection.CachedMethod.lambda$find$0(CachedMethod.java:49)
+  app//org.codehaus.groovy.reflection.CachedMethod$$Lambda$74/0x0000000100171c40.compare(Unknown Source)
+  java.base@11.0.26-internal/java.util.Arrays.binarySearch0(Arrays.java:2548)
+  java.base@11.0.26-internal/java.util.Arrays.binarySearch(Arrays.java:2485)
+  app//org.codehaus.groovy.reflection.CachedMethod.find(CachedMethod.java:47)
+  app//groovy.lang.MetaClassImpl.applyPropertyDescriptors(MetaClassImpl.java:2709)
+  app//groovy.lang.MetaClassImpl.setupProperties(MetaClassImpl.java:2452)
+  app//groovy.lang.MetaClassImpl.addProperties(MetaClassImpl.java:3474)
+  app//groovy.lang.MetaClassImpl.reinitialize(MetaClassImpl.java:3448)
+  app//groovy.lang.MetaClassImpl.initialize(MetaClassImpl.java:3441)
+  app//org.codehaus.groovy.reflection.ClassInfo.getMetaClassUnderLock(ClassInfo.java:272)
+  app//org.codehaus.groovy.reflection.ClassInfo.getMetaClass(ClassInfo.java:314)
+  app//org.codehaus.groovy.runtime.metaclass.MetaClassRegistryImpl.getMetaClass(MetaClassRegistryImpl.java:269)
+  app//org.codehaus.groovy.vmplugin.v8.Selector$InitSelector.getMetaClass(Selector.java:406)
+  app//org.codehaus.groovy.vmplugin.v8.Selector$MethodSelector.setCallSiteTarget(Selector.java:1020)
+  app//org.codehaus.groovy.vmplugin.v8.IndyInterface.fallback(IndyInterface.java:360)
+  app//org.codehaus.groovy.vmplugin.v8.IndyInterface.access$000(IndyInterface.java:50)
+  app//org.codehaus.groovy.vmplugin.v8.IndyInterface$FallbackSupplier.get(IndyInterface.java:282)
+  app//org.codehaus.groovy.vmplugin.v8.IndyInterface.lambda$fromCache$1(IndyInterface.java:304)
+  app//org.codehaus.groovy.vmplugin.v8.IndyInterface$$Lambda$89/0x000000010017dc40.provide(Unknown Source)
+  app//org.codehaus.groovy.vmplugin.v8.CacheableCallSite.getAndPut(CacheableCallSite.java:70)
+  app//org.codehaus.groovy.vmplugin.v8.IndyInterface.lambda$fromCache$2(IndyInterface.java:301)
+  app//org.codehaus.groovy.vmplugin.v8.IndyInterface$$Lambda$88/0x000000010017d840.apply(Unknown Source)
+  app//org.codehaus.groovy.vmplugin.v8.IndyInterface.doWithCallSite(IndyInterface.java:376)
+  app//org.codehaus.groovy.vmplugin.v8.IndyInterface.fromCache(IndyInterface.java:298)
+  java.base@11.0.26-internal/java.lang.invoke.LambdaForm$DMH/0x0000000100175840.invokeStatic(LambdaForm$DMH)
+  java.base@11.0.26-internal/java.lang.invoke.LambdaForm$MH/0x000000010017cc40.invoke(LambdaForm$MH)
+  java.base@11.0.26-internal/java.lang.invoke.Invokers$Holder.linkToCallSite(Invokers$Holder)
+  app//nextflow.util.KryoHelper.newInstance(SerializationHelper.groovy:87)
+  java.base@11.0.26-internal/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+  java.base@11.0.26-internal/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+  java.base@11.0.26-internal/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+  java.base@11.0.26-internal/java.lang.reflect.Method.invoke(Method.java:566)
+  app//org.codehaus.groovy.reflection.CachedMethod.invoke(CachedMethod.java:343)
+  app//groovy.lang.MetaMethod.doMethodInvoke(MetaMethod.java:328)
+  app//groovy.lang.MetaClassImpl.invokeStaticMethod(MetaClassImpl.java:1586)
+  app//org.codehaus.groovy.runtime.InvokerHelper.invokeMethod(InvokerHelper.java:611)
+  app//org.codehaus.groovy.runtime.ScriptBytecodeAdapter.invokeMethodN(ScriptBytecodeAdapter.java:182)
+  app//nextflow.util.KryoHelper$1.methodMissing(SerializationHelper.groovy)
+  java.base@11.0.26-internal/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+  java.base@11.0.26-internal/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+  java.base@11.0.26-internal/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+  java.base@11.0.26-internal/java.lang.reflect.Method.invoke(Method.java:566)
+  app//org.codehaus.groovy.reflection.CachedMethod.invoke(CachedMethod.java:343)
+  app//groovy.lang.MetaClassImpl.invokeMissingMethod(MetaClassImpl.java:924)
+  app//groovy.lang.MetaClassImpl.invokePropertyOrMissing(MetaClassImpl.java:1413)
+  app//groovy.lang.MetaClassImpl.doInvokeMethod(MetaClassImpl.java:1335)
+  app//groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1088)
+  app//groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1007)
+  java.base@11.0.26-internal/java.lang.invoke.LambdaForm$DMH/0x0000000100190840.invokeInterface(LambdaForm$DMH)
+  java.base@11.0.26-internal/java.lang.invoke.LambdaForm$MH/0x000000010024ac40.invoke(LambdaForm$MH)
+  java.base@11.0.26-internal/java.lang.invoke.LambdaForm$MH/0x0000000100254040.invoke(LambdaForm$MH)
+  java.base@11.0.26-internal/java.lang.invoke.LambdaForm$MH/0x0000000100204440.guardWithCatch(LambdaForm$MH)
+  java.base@11.0.26-internal/java.lang.invoke.LambdaForm$MH/0x000000010017f440.reinvoke(LambdaForm$MH)
+  java.base@11.0.26-internal/java.lang.invoke.LambdaForm$MH/0x000000010017e840.guard(LambdaForm$MH)
+  java.base@11.0.26-internal/java.lang.invoke.LambdaForm$MH/0x000000010017f440.reinvoke(LambdaForm$MH)
+  java.base@11.0.26-internal/java.lang.invoke.LambdaForm$MH/0x000000010017e840.guard(LambdaForm$MH)
+  java.base@11.0.26-internal/java.lang.invoke.LambdaForm$MH/0x000000010017f440.reinvoke(LambdaForm$MH)
+  java.base@11.0.26-internal/java.lang.invoke.LambdaForm$MH/0x00000001001d1840.invoke(LambdaForm$MH)
+  java.base@11.0.26-internal/java.lang.invoke.LambdaForm$MH/0x0000000100196040.invokeExact_MT(LambdaForm$MH)
+  app//org.codehaus.groovy.vmplugin.v8.IndyInterface.fromCache(IndyInterface.java:321)
+  java.base@11.0.26-internal/java.lang.invoke.LambdaForm$DMH/0x0000000100175840.invokeStatic(LambdaForm$DMH)
+  java.base@11.0.26-internal/java.lang.invoke.LambdaForm$MH/0x000000010017cc40.invoke(LambdaForm$MH)
+  java.base@11.0.26-internal/java.lang.invoke.Invokers$Holder.linkToCallSite(Invokers$Holder)
+  app//nextflow.util.KryoHelper$1.initialValue(SerializationHelper.groovy:60)
+  app//nextflow.util.KryoHelper$1.initialValue(SerializationHelper.groovy)
+  java.base@11.0.26-internal/java.lang.ThreadLocal.setInitialValue(ThreadLocal.java:195)
+  java.base@11.0.26-internal/java.lang.ThreadLocal.get(ThreadLocal.java:172)
+  java.base@11.0.26-internal/java.lang.invoke.DirectMethodHandle$Holder.invokeVirtual(DirectMethodHandle$Holder)
+  java.base@11.0.26-internal/java.lang.invoke.LambdaForm$MH/0x0000000100204440.guardWithCatch(LambdaForm$MH)
+  java.base@11.0.26-internal/java.lang.invoke.LambdaForm$MH/0x000000010017f440.reinvoke(LambdaForm$MH)
+  java.base@11.0.26-internal/java.lang.invoke.LambdaForm$MH/0x000000010017e840.guard(LambdaForm$MH)
+  java.base@11.0.26-internal/java.lang.invoke.LambdaForm$MH/0x000000010017f440.reinvoke(LambdaForm$MH)
+  java.base@11.0.26-internal/java.lang.invoke.LambdaForm$MH/0x000000010017e840.guard(LambdaForm$MH)
+  java.base@11.0.26-internal/java.lang.invoke.LambdaForm$MH/0x000000010017f440.reinvoke(LambdaForm$MH)
+  java.base@11.0.26-internal/java.lang.invoke.LambdaForm$MH/0x00000001001d1840.invoke(LambdaForm$MH)
+  java.base@11.0.26-internal/java.lang.invoke.LambdaForm$MH/0x0000000100196040.invokeExact_MT(LambdaForm$MH)
+  app//org.codehaus.groovy.vmplugin.v8.IndyInterface.fromCache(IndyInterface.java:321)
+  java.base@11.0.26-internal/java.lang.invoke.LambdaForm$DMH/0x0000000100175840.invokeStatic(LambdaForm$DMH)
+  java.base@11.0.26-internal/java.lang.invoke.LambdaForm$MH/0x000000010017cc40.invoke(LambdaForm$MH)
+  java.base@11.0.26-internal/java.lang.invoke.Invokers$Holder.linkToCallSite(Invokers$Holder)
+  app//nextflow.util.KryoHelper.kryo(SerializationHelper.groovy:79)
+  java.base@11.0.26-internal/java.lang.invoke.DirectMethodHandle$Holder.invokeStatic(DirectMethodHandle$Holder)
+  java.base@11.0.26-internal/java.lang.invoke.LambdaForm$MH/0x0000000100204c40.invoke(LambdaForm$MH)
+  java.base@11.0.26-internal/java.lang.invoke.LambdaForm$MH/0x0000000100204440.guardWithCatch(LambdaForm$MH)
+  java.base@11.0.26-internal/java.lang.invoke.LambdaForm$MH/0x000000010017f440.reinvoke(LambdaForm$MH)
+  java.base@11.0.26-internal/java.lang.invoke.LambdaForm$MH/0x000000010017e840.guard(LambdaForm$MH)
+  java.base@11.0.26-internal/java.lang.invoke.LambdaForm$MH/0x000000010017f440.reinvoke(LambdaForm$MH)
+  java.base@11.0.26-internal/java.lang.invoke.LambdaForm$MH/0x00000001001d1840.invoke(LambdaForm$MH)
+  java.base@11.0.26-internal/java.lang.invoke.LambdaForm$MH/0x0000000100196040.invokeExact_MT(LambdaForm$MH)
+  app//org.codehaus.groovy.vmplugin.v8.IndyInterface.fromCache(IndyInterface.java:321)
+  java.base@11.0.26-internal/java.lang.invoke.LambdaForm$DMH/0x0000000100175840.invokeStatic(LambdaForm$DMH)
+  java.base@11.0.26-internal/java.lang.invoke.LambdaForm$MH/0x000000010017cc40.invoke(LambdaForm$MH)
+  java.base@11.0.26-internal/java.lang.invoke.Invokers$Holder.linkToCallSite(Invokers$Holder)
+  app//nextflow.util.KryoHelper.serialize(SerializationHelper.groovy:166)
+  app//nextflow.trace.TraceRecord.serialize(TraceRecord.groovy:573)
+  app//nextflow.cache.CacheDB.writeTaskEntry0(CacheDB.groovy:147)
+  java.base@11.0.26-internal/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+  java.base@11.0.26-internal/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+  java.base@11.0.26-internal/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+  java.base@11.0.26-internal/java.lang.reflect.Method.invoke(Method.java:566)
+  app//org.codehaus.groovy.reflection.CachedMethod.invoke(CachedMethod.java:343)
+  app//groovy.lang.MetaMethod.doMethodInvoke(MetaMethod.java:328)
+  app//groovy.lang.MetaClassImpl.doInvokeMethod(MetaClassImpl.java:1333)
+  app//groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1088)
+  app//groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1007)
+  app//org.codehaus.groovy.runtime.InvokerHelper.invokePogoMethod(InvokerHelper.java:645)
+  app//org.codehaus.groovy.runtime.InvokerHelper.invokeMethod(InvokerHelper.java:628)
+  app//org.codehaus.groovy.runtime.InvokerHelper.invokeMethodSafe(InvokerHelper.java:82)
+  app//nextflow.cache.CacheDB$_putTaskAsync_closure1.doCall(CacheDB.groovy:157)
+  app//nextflow.cache.CacheDB$_putTaskAsync_closure1.call(CacheDB.groovy)
+  app//groovyx.gpars.agent.AgentBase.onMessage(AgentBase.java:102)
+  app//groovyx.gpars.agent.Agent.handleMessage(Agent.java:84)
+  app//groovyx.gpars.agent.AgentCore$1.handleMessage(AgentCore.java:48)
+  app//groovyx.gpars.util.AsyncMessagingCore.run(AsyncMessagingCore.java:132)
+  java.base@11.0.26-internal/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1128)
+  java.base@11.0.26-internal/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:628)
+  java.base@11.0.26-internal/java.lang.Thread.run(Thread.java:829)
+
+Jan-04 05:07:59.006 [TaskFinalizer-1] WARN  nextflow.util.SimpleAgent - Got an interrupted exception while taking agent result | java.lang.InterruptedException
+Jan-04 05:07:59.316 [main] DEBUG nextflow.cache.CacheDB - Closing CacheDB done
+Jan-04 05:07:59.345 [main] DEBUG nextflow.script.ScriptRunner - > Execution complete -- Goodbye
